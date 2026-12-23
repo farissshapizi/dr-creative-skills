@@ -1,0 +1,13 @@
+{
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "style": "clean-light",
+  "scenes": [
+    { "type": "title", "duration": 75, "title": "Animated explainer videos", "subtitle": "with Claude Code" },
+    { "type": "checklist", "duration": 120, "heading": "Claude", "items": ["Writes the script", "Plans every shot", "Adds music + sound", "Builds the whole film"] },
+    { "type": "caption", "duration": 60, "text": "frame by frame", "highlight": ["frame"] },
+    { "type": "cards", "duration": 90, "heading": "Pick a style", "cards": [{ "title": "Clean light", "body": "Tutorials" }, { "title": "Dark keynote", "body": "Launches" }, { "title": "Paper", "body": "Stories" }] },
+    { "type": "bignumber", "duration": 75, "value": 60, "suffix": "s", "label": "from idea to MP4" }
+  ]
+}

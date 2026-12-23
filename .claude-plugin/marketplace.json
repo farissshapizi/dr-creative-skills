@@ -1,0 +1,20 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "dr-creative",
+  "description": "Skill video untuk team media creative Dental Republik.",
+  "owner": { "name": "farissshapizi", "url": "https://github.com/farissshapizi" },
+  "plugins": [
+    {
+      "name": "animated-explainer",
+      "source": "./plugins/animated-explainer",
+      "description": "Video explainer animasi dengan Remotion (reel, promo, slide video).",
+      "category": "media"
+    },
+    {
+      "name": "lemo-opuscar",
+      "source": { "source": "git-subdir", "url": "https://github.com/lemomo-ai/lemo-opuscar.git", "path": "plugin" },
+      "description": "Filem pendek dalam gaya sinematik (Watercolor, Paper Pop-up, Ukiyo-e dan lain-lain), dari perpustakaan Lemo-Opuscar (MIT).",
+      "category": "media"
+    }
+  ]
+}
