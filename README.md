@@ -10,11 +10,6 @@ Skill video Claude untuk team media creative Dental Republik. Satu marketplace, 
 ## 1. Sebelum mula
 
 - **Claude Code**: app desktop Claude (tab Code) atau CLI `claude`.
-- **Akses ke repo ini**: repo ini *private*. Minta admin tambah akaun GitHub anda sebagai collaborator, kemudian terima jemputan dalam e-mel.
-- **Login GitHub di komputer anda** (sekali sahaja):
-  ```bash
-  gh auth login
-  ```
 - **Node.js 18+, ffmpeg dan Python 3.10+.** Kalau belum ada, minta Claude semak: *"Semak sama ada Node, ffmpeg dan Python dah dipasang."*
 
 ## 2. Pasang (sekali sahaja)
@@ -72,5 +67,4 @@ Claude akan tulis skrip dan treatment, render, semak, kemudian serahkan MP4 + po
 
 ## Untuk admin
 
-- Tambah ahli team: GitHub → repo ini → **Settings → Collaborators → Add people** (atau `gh api -X PUT repos/farissshapizi/dr-creative-skills/collaborators/<username> -f permission=pull`).
 - Ubah skill: edit `plugins/animated-explainer/skills/animated-explainer/`, naikkan `version` dalam `plugins/animated-explainer/.claude-plugin/plugin.json`, kemudian push.
